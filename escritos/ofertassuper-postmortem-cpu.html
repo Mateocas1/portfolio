@@ -3,10 +3,10 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>ofertaSUPER se quedó sin CPU: el problema era el algoritmo — Mateo Vazquez Castiglione</title>
+    <title>Cómo reduje el consumo de CPU de ofertaSUPER — Mateo Vazquez Castiglione</title>
     <meta
       name="description"
-      content="Postmortem de ofertaSUPER: Vercel pausó el sitio 30 días por pasar la CPU del plan gratuito. Cómo lo diagnostiqué sin métricas por ruta, la cuenta de productos por ofertas y el índice por EAN que bajó el costo de segundos a milisegundos."
+      content="Con un índice por EAN bajé el tiempo de CPU por página de 10–16 s a 18–173 ms en una réplica local. El sitio volvió a estar en línea el 14 de noviembre de 2026."
     />
     <script>
       (() => {
@@ -32,11 +32,11 @@
     </script>
     <meta
       property="og:title"
-      content="ofertaSUPER se quedó sin CPU: el problema era el algoritmo"
+      content="Cómo reduje el consumo de CPU de ofertaSUPER"
     />
     <meta
       property="og:description"
-      content="Vercel pausó el sitio 30 días. Sin métricas por ruta, lo diagnostiqué leyendo el código y midiendo una réplica: 1.200 millones de comparaciones por request, y un índice que las bajó a milisegundos."
+      content="Con un índice por EAN bajé el tiempo de CPU por página de 10–16 s a 18–173 ms en una réplica local. El sitio volvió a estar en línea el 14 de noviembre de 2026."
     />
     <meta property="og:type" content="article" />
     <meta property="og:locale" content="es_AR" />
@@ -59,7 +59,7 @@
       {
         "@context": "https://schema.org",
         "@type": "BlogPosting",
-        "headline": "ofertaSUPER se quedó sin CPU: el problema era el algoritmo",
+        "headline": "Cómo reduje el consumo de CPU de ofertaSUPER",
         "datePublished": "2026-10-28",
         "inLanguage": "es-AR",
         "author": {
@@ -128,11 +128,9 @@
       <article class="article">
         <header class="article-header">
           <p class="eyebrow">Postmortem · ofertaSUPER</p>
-          <h1>ofertaSUPER se quedó sin CPU: el problema era el algoritmo</h1>
+          <h1>Cómo reduje el consumo de CPU de ofertaSUPER</h1>
           <p class="article-dek">
-            Vercel pausó el sitio durante 30 días. Sin métricas por ruta, lo
-            diagnostiqué leyendo el código y midiendo una réplica local: cada
-            request recorría 1.200 millones de comparaciones.
+            Con un índice por EAN bajé el tiempo de CPU por página de 10–16 s a 18–173 ms en una réplica local. El sitio volvió a estar en línea el 14 de noviembre de 2026.
           </p>
           <p class="article-meta">
             <span>Mateo Vazquez Castiglione</span>

@@ -5,9 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta
       name="description"
-      content="Mateo Vazquez Castiglione, desarrollador backend e integraciones con IA en Buenos Aires. TypeScript, PostgreSQL, Python, Go y Java. Un trabajo para una clienta y cuatro proyectos propios, con números medidos y límites declarados: Mena Nails, ofertaSUPER, Rinde tu Plata, Planner y ShelfOps."
+      content="Mateo Vazquez Castiglione, AI Engineer en Buenos Aires. Agentes LLM con MCP, evaluación de modelos y verificación de comprobantes con TypeScript, Python y PostgreSQL."
     />
-    <title>Mateo Vazquez Castiglione | Desarrollador backend e integraciones con IA</title>
+    <title>Mateo Vazquez Castiglione | AI Engineer</title>
     <script>
       (() => {
         try {
@@ -32,10 +32,10 @@
         }
       })();
     </script>
-    <meta property="og:title" content="Mateo Vazquez Castiglione | Desarrollador backend e integraciones con IA" />
+    <meta property="og:title" content="Mateo Vazquez Castiglione | AI Engineer" />
     <meta
       property="og:description"
-      content="Desarrollador backend e integraciones con IA (TypeScript, PostgreSQL, Python, Go, Java). Proyectos: Mena Nails, ofertaSUPER, Rinde tu Plata, Planner y ShelfOps."
+      content="Mateo Vazquez Castiglione, AI Engineer en Buenos Aires. Agentes LLM con MCP, evaluación de modelos y verificación de comprobantes con TypeScript, Python y PostgreSQL."
     />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://mateocas1.github.io/portfolio/" />
@@ -44,7 +44,7 @@
       content="https://mateocas1.github.io/portfolio/assets/profile-og.jpg"
     />
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="Mateo Vazquez Castiglione | Desarrollador backend e integraciones con IA" />
+    <meta name="twitter:title" content="Mateo Vazquez Castiglione | AI Engineer" />
     <link rel="canonical" href="https://mateocas1.github.io/portfolio/" />
     <link
       rel="icon"
@@ -64,7 +64,7 @@
         "@context": "https://schema.org",
         "@type": "Person",
         "name": "Mateo Vazquez Castiglione",
-        "jobTitle": "Desarrollador backend e integraciones con IA",
+        "jobTitle": "AI Engineer",
         "url": "https://mateocas1.github.io/portfolio/",
         "image": "https://mateocas1.github.io/portfolio/assets/profile-og.jpg",
         "address": {
@@ -73,7 +73,7 @@
           "addressCountry": "AR"
         },
         "alumniOf": "UTN FRBA",
-        "knowsAbout": ["Java", "Spring Boot", "TypeScript", "Go", "PostgreSQL", "REST APIs"],
+        "knowsAbout": ["LLM agents", "MCP", "LLM evaluation", "Python", "TypeScript", "Go", "PostgreSQL", "REST APIs"],
         "sameAs": [
           "https://github.com/Mateocas1",
           "https://www.linkedin.com/in/vazquezmateo"
@@ -121,6 +121,7 @@
           <a href="#formacion" data-i18n="nav.education">Formación</a>
           <a href="#contacto" data-i18n="nav.contact">Contacto</a>
           <a
+            data-resume
             href="./CV_Mateo_Vazquez_Castiglione.pdf"
             target="_blank"
             rel="noreferrer"
@@ -138,28 +139,19 @@
             <p class="availability">
               <span class="status-dot" aria-hidden="true"></span
               ><span data-i18n="hero.status"
-                >Disponible para roles de backend e integraciones con IA · Buenos Aires</span
+                >Disponible para trabajar · Buenos Aires</span
               >
             </p>
             <h1>Mateo Vazquez Castiglione</h1>
-            <p class="hero-role" data-i18n="hero.role">
-              Desarrollador backend e integraciones con IA: construyo backend en
-              TypeScript/Node y PostgreSQL, y también en Python, Go y Java;
-              integro LLMs en flujos reales con confirmación humana y evals.
-            </p>
-            <p class="hero-lead" data-i18n="hero.lead">
-              Diseño, decido y verifico: defino los tests, los criterios de
-              revisión y las mediciones. Agentes de IA escriben buena parte del
-              código bajo esos tests y esa revisión. Abajo, un
-              trabajo para una clienta y cuatro proyectos propios, contados
-              como historias.
-            </p>
+            <p class="hero-role" data-i18n="hero.role">AI Engineer · Agentes LLM, tool calling con MCP y evals</p>
+            <p class="hero-lead" data-i18n="hero.lead">Construyo agentes en TypeScript y Python con PostgreSQL. El modelo propone cambios y una persona o una regla de negocio los aprueba. Cuando programo, defino las pruebas, los agentes escriben código y reviso cada cambio.</p>
             <div class="hero-actions">
               <a class="button primary" href="#proyectos" data-i18n="cta.projects"
                 >Ver proyectos</a
               >
               <a
                 class="button ghost"
+                data-resume
                 href="./CV_Mateo_Vazquez_Castiglione.pdf"
                 target="_blank"
                 rel="noreferrer"
@@ -237,19 +229,17 @@
               <h3>Mena Nails</h3>
             </div>
             <p class="project-meta">
-              <span data-i18n="project.mena.range">may 2026 – oct 2026</span>
-              <span data-i18n="project.mena.client">Clienta freelance · trabajo terminado</span>
+              <span data-i18n="project.mena.range">may 2026 – actualidad</span>
+              <span data-i18n="project.mena.client">AI Engineer freelance · mantenimiento</span>
               <span data-i18n="project.mena.prod">Pre-lanzamiento</span>
             </p>
-            <p class="project-summary" data-i18n="project.mena.summary">
-              Software para un estudio de uñas en Boulogne, trabajo remoto.
-            </p>
+            <p class="project-summary" data-i18n="project.mena.summary">La dueña consulta turnos y stock desde Telegram y confirma cada cambio con un toque. Un servicio en Python verifica los comprobantes de las señas.</p>
             <dl class="psr">
               <div><dt data-i18n="psr.problem">Problema</dt><dd data-i18n="project.mena.problem">La dueña de un estudio de uñas en Boulogne necesitaba que sus clientas reservaran y pagaran la seña online, y poder consultar turnos y stock desde el celular.</dd></div>
               <div><dt data-i18n="psr.discovery">Qué descubrí</dt><dd data-i18n="project.mena.discovery">Que la decisión riesgosa no podía quedar en manos de un modelo: una escritura equivocada en la agenda o un comprobante falso cuestan plata. Y que el modelo había que elegirlo midiendo.</dd></div>
               <div><dt data-i18n="psr.solution">Qué construí</dt><dd data-i18n="project.mena.solution">Una API de inventario en Go y PostgreSQL con contrato OpenAPI 3.1; un asistente de Telegram en TypeScript que usa esa API por MCP y no escribe nada sin que la dueña lo confirme con un botón de un solo uso; un verificador de comprobantes en Python donde aprueba código determinístico, nunca el modelo; y la app de turnos con Mercado Pago Checkout Pro.</dd></div>
-              <div><dt data-i18n="psr.result">Resultado medido</dt><dd data-i18n="project.mena.result">Elegí el modelo con un eval propio de 87 casos de tool-calling sobre 6 LLMs: el elegido aprobó completos 84 de 87. El verificador aprobó 0 de 30 comprobantes adversariales en un set sintético de 150, con los modelos elegidos. Quedó en pre-lanzamiento: no hay un deploy público para visitar.</dd></div>
-              <div><dt data-i18n="psr.change">Qué cambiaría hoy</dt><dd data-i18n="project.mena.change">Probaría el verificador con comprobantes reales (el set es sintético) y dejaría un deploy en línea antes de cerrar el trabajo.</dd></div>
+              <div><dt data-i18n="psr.result">Resultado medido</dt><dd data-i18n="project.mena.result">Comparé 6 LLMs en 87 casos. El elegido acertó la herramienta en el 98,9 % y pasó 84 casos completos. En una prueba con 150 comprobantes sintéticos, el verificador rechazó o derivó a revisión los 30 adversariales.</dd></div>
+              <div><dt data-i18n="psr.change">Qué cambiaría hoy</dt><dd data-i18n="project.mena.change">Antes de abrir las reservas al público, probaría el verificador con comprobantes reales anonimizados.</dd></div>
             </dl>
             <p class="project-tech">
               Go · PostgreSQL · OpenAPI · TypeScript · MCP · Python · FastAPI ·
@@ -281,10 +271,10 @@
               mezcla tiendas.
             </p>
             <dl class="psr">
-              <div><dt data-i18n="psr.problem">Problema</dt><dd data-i18n="project.super.problem">Vercel pausó el sitio por pasarse de la CPU del plan gratuito.</dd></div>
+              <div><dt data-i18n="psr.problem">Problema</dt><dd data-i18n="project.super.problem">A medida que crecía el catálogo, comparar precios consumía cada vez más CPU.</dd></div>
               <div><dt data-i18n="psr.discovery">Qué descubrí</dt><dd data-i18n="project.super.discovery">Cada producto recorría todas las ofertas: unos 1.200 millones de comparaciones por request y 10-16 s de CPU por página.</dd></div>
               <div><dt data-i18n="psr.solution">Qué construí</dt><dd data-i18n="project.super.solution">Un índice por EAN armado una vez por proceso. Antes de cambiar el algoritmo dejé el viejo como oráculo y un test que cuenta lecturas.</dd></div>
-              <div><dt data-i18n="psr.result">Resultado medido</dt><dd data-i18n="project.super.result">De 10-16 s a 18-173 ms de CPU por página, medido en réplica local, con salida idéntica en 25 de 25 casos. El sitio volvió a estar en línea el 14/11, con más de 25.000 productos de 5 supermercados.</dd></div>
+              <div><dt data-i18n="psr.result">Resultado medido</dt><dd data-i18n="project.super.result">De 10-16 s a 18-173 ms de CPU por página, medido en réplica local, con salida idéntica en 25 de 25 casos. Hoy ofertasuper.com compara más de 25.000 productos de 5 supermercados.</dd></div>
               <div><dt data-i18n="psr.change">Qué cambiaría hoy</dt><dd data-i18n="project.super.change">Mediría la CPU por ruta desde el primer deploy: el plan gratuito no da esa métrica, así que el arreglo está medido en una réplica local y todavía no en producción.</dd></div>
             </dl>
             <p class="project-tech">
@@ -429,10 +419,7 @@
         <div class="section-head">
           <p class="eyebrow" data-i18n="skills.eyebrow">Stack</p>
           <h2 data-i18n="skills.title">Con qué trabajo</h2>
-          <p data-i18n="skills.lead">
-            El foco está en el backend y las integraciones con IA: APIs, datos y
-            LLMs con confirmación humana. El frontend va al final.
-          </p>
+          <p data-i18n="skills.lead">Uso TypeScript para conectar agentes con herramientas por MCP, Python para verificar comprobantes y PostgreSQL para guardar los datos.</p>
         </div>
         <!-- Everything inside [data-stack-cards] is driven by css/stack-cards.css, js/stack-cards.js and js/i18n/stack.js -->
         <div class="stack-cards" data-stack-cards>
@@ -441,6 +428,87 @@
             <span class="stack-hint__touch" data-i18n="stack.hint.touch">Tocá una tarjeta para ver dónde y cómo la usé.</span>
           </p>
           <div class="stack-areas">
+            <div class="stack-area stack-area--half">
+              <h3 class="stack-area__title" data-i18n="stack.group.ai">IA</h3>
+              <ul class="stack-area__list" role="list">
+                <li class="stack-card" data-stack-card>
+                  <div class="stack-card__inner">
+                    <div class="stack-card__face stack-card__front">
+                      <span class="stack-card__mark" aria-hidden="true">.py</span>
+                      <span class="stack-card__title">
+                        <span class="stack-card__name">Python</span>
+                        <span class="stack-card__meta">FastAPI · pytest</span>
+                      </span>
+                    </div>
+                    <div class="stack-card__face stack-card__back">
+                      <p class="stack-card__where">Mena Nails</p>
+                      <p class="stack-card__how" data-i18n="stack.python.how">Microservicio que verifica comprobantes con LLMs: con los modelos elegidos, 0 aprobaciones indebidas en 30 comprobantes adversariales sintéticos.</p>
+                    </div>
+                  </div>
+                  <button class="stack-card__toggle" type="button" aria-pressed="false" data-stack-js hidden>
+                    <span class="stack-card__sr">Python<span data-i18n="stack.toggle">: dónde y cómo lo usé</span></span>
+                  </button>
+                </li>
+                <li class="stack-card" data-stack-card>
+                  <div class="stack-card__inner">
+                    <div class="stack-card__face stack-card__front">
+                      <span class="stack-card__logos" aria-hidden="true"><span class="stack-logo" data-logo="claude"></span><span class="stack-logo" data-logo="openai"></span></span>
+                      <span class="stack-card__title">
+                        <span class="stack-card__name">Claude Code · Codex</span>
+                        <span class="stack-card__meta">MCP · evals</span>
+                      </span>
+                    </div>
+                    <div class="stack-card__face stack-card__back">
+                      <p class="stack-card__where" data-i18n="stack.where.every">Todos los proyectos</p>
+                      <p class="stack-card__how" data-i18n="stack.claude.how">Desarrollo bajo ODD: specs, decisiones y evidencia por tarea; reviso cada cambio. MCP de solo lectura en rindetuplata y evals de 6 LLMs en Mena Nails.</p>
+                    </div>
+                  </div>
+                  <button class="stack-card__toggle" type="button" aria-pressed="false" data-stack-js hidden>
+                    <span class="stack-card__sr">Claude Code · Codex<span data-i18n="stack.toggle">: dónde y cómo lo usé</span></span>
+                  </button>
+                </li>
+              </ul>
+            </div>
+            <div class="stack-area stack-area--half">
+              <h3 class="stack-area__title" data-i18n="stack.group.integrations">Integraciones</h3>
+              <ul class="stack-area__list" role="list">
+                <li class="stack-card" data-stack-card>
+                  <div class="stack-card__inner">
+                    <div class="stack-card__face stack-card__front">
+                      <span class="stack-card__logos" aria-hidden="true"><span class="stack-logo" data-logo="mercadopago"></span></span>
+                      <span class="stack-card__title">
+                        <span class="stack-card__name">Mercado Pago</span>
+                        <span class="stack-card__meta">Checkout Pro</span>
+                      </span>
+                    </div>
+                    <div class="stack-card__face stack-card__back">
+                      <p class="stack-card__where">Mena Nails</p>
+                      <p class="stack-card__how" data-i18n="stack.mercadopago.how">Señas con Checkout Pro y webhooks en la app de turnos. Pre-lanzamiento.</p>
+                    </div>
+                  </div>
+                  <button class="stack-card__toggle" type="button" aria-pressed="false" data-stack-js hidden>
+                    <span class="stack-card__sr">Mercado Pago<span data-i18n="stack.toggle">: dónde y cómo lo usé</span></span>
+                  </button>
+                </li>
+                <li class="stack-card" data-stack-card>
+                  <div class="stack-card__inner">
+                    <div class="stack-card__face stack-card__front">
+                      <span class="stack-card__logos" aria-hidden="true"><span class="stack-logo" data-logo="vtex"></span></span>
+                      <span class="stack-card__title">
+                        <span class="stack-card__name">VTEX</span>
+                      </span>
+                    </div>
+                    <div class="stack-card__face stack-card__back">
+                      <p class="stack-card__where">ofertaSUPER</p>
+                      <p class="stack-card__how" data-i18n="stack.vtex.how">Catálogo de Carrefour, Disco, Jumbo y Vea desde la API de VTEX; Coto va por su búsqueda.</p>
+                    </div>
+                  </div>
+                  <button class="stack-card__toggle" type="button" aria-pressed="false" data-stack-js hidden>
+                    <span class="stack-card__sr">VTEX<span data-i18n="stack.toggle">: dónde y cómo lo usé</span></span>
+                  </button>
+                </li>
+              </ul>
+            </div>
             <div class="stack-area stack-area--full">
               <h3 class="stack-area__title" data-i18n="stack.group.backend">Backend</h3>
               <ul class="stack-area__list" role="list">
@@ -586,87 +654,6 @@
                   </div>
                   <button class="stack-card__toggle" type="button" aria-pressed="false" data-stack-js hidden>
                     <span class="stack-card__sr">DuckDB · dbt<span data-i18n="stack.toggle">: dónde y cómo lo usé</span></span>
-                  </button>
-                </li>
-              </ul>
-            </div>
-            <div class="stack-area stack-area--half">
-              <h3 class="stack-area__title" data-i18n="stack.group.integrations">Integraciones</h3>
-              <ul class="stack-area__list" role="list">
-                <li class="stack-card" data-stack-card>
-                  <div class="stack-card__inner">
-                    <div class="stack-card__face stack-card__front">
-                      <span class="stack-card__logos" aria-hidden="true"><span class="stack-logo" data-logo="mercadopago"></span></span>
-                      <span class="stack-card__title">
-                        <span class="stack-card__name">Mercado Pago</span>
-                        <span class="stack-card__meta">Checkout Pro</span>
-                      </span>
-                    </div>
-                    <div class="stack-card__face stack-card__back">
-                      <p class="stack-card__where">Mena Nails</p>
-                      <p class="stack-card__how" data-i18n="stack.mercadopago.how">Señas con Checkout Pro y webhooks en la app de turnos. Pre-lanzamiento.</p>
-                    </div>
-                  </div>
-                  <button class="stack-card__toggle" type="button" aria-pressed="false" data-stack-js hidden>
-                    <span class="stack-card__sr">Mercado Pago<span data-i18n="stack.toggle">: dónde y cómo lo usé</span></span>
-                  </button>
-                </li>
-                <li class="stack-card" data-stack-card>
-                  <div class="stack-card__inner">
-                    <div class="stack-card__face stack-card__front">
-                      <span class="stack-card__logos" aria-hidden="true"><span class="stack-logo" data-logo="vtex"></span></span>
-                      <span class="stack-card__title">
-                        <span class="stack-card__name">VTEX</span>
-                      </span>
-                    </div>
-                    <div class="stack-card__face stack-card__back">
-                      <p class="stack-card__where">ofertaSUPER</p>
-                      <p class="stack-card__how" data-i18n="stack.vtex.how">Catálogo de Carrefour, Disco, Jumbo y Vea desde la API de VTEX; Coto va por su búsqueda.</p>
-                    </div>
-                  </div>
-                  <button class="stack-card__toggle" type="button" aria-pressed="false" data-stack-js hidden>
-                    <span class="stack-card__sr">VTEX<span data-i18n="stack.toggle">: dónde y cómo lo usé</span></span>
-                  </button>
-                </li>
-              </ul>
-            </div>
-            <div class="stack-area stack-area--half">
-              <h3 class="stack-area__title" data-i18n="stack.group.ai">IA</h3>
-              <ul class="stack-area__list" role="list">
-                <li class="stack-card" data-stack-card>
-                  <div class="stack-card__inner">
-                    <div class="stack-card__face stack-card__front">
-                      <span class="stack-card__mark" aria-hidden="true">.py</span>
-                      <span class="stack-card__title">
-                        <span class="stack-card__name">Python</span>
-                        <span class="stack-card__meta">FastAPI · pytest</span>
-                      </span>
-                    </div>
-                    <div class="stack-card__face stack-card__back">
-                      <p class="stack-card__where">Mena Nails</p>
-                      <p class="stack-card__how" data-i18n="stack.python.how">Microservicio que verifica comprobantes con LLMs: con los modelos elegidos, 0 aprobaciones indebidas en 30 comprobantes adversariales sintéticos.</p>
-                    </div>
-                  </div>
-                  <button class="stack-card__toggle" type="button" aria-pressed="false" data-stack-js hidden>
-                    <span class="stack-card__sr">Python<span data-i18n="stack.toggle">: dónde y cómo lo usé</span></span>
-                  </button>
-                </li>
-                <li class="stack-card" data-stack-card>
-                  <div class="stack-card__inner">
-                    <div class="stack-card__face stack-card__front">
-                      <span class="stack-card__logos" aria-hidden="true"><span class="stack-logo" data-logo="claude"></span><span class="stack-logo" data-logo="openai"></span></span>
-                      <span class="stack-card__title">
-                        <span class="stack-card__name">Claude Code · Codex</span>
-                        <span class="stack-card__meta">MCP · evals</span>
-                      </span>
-                    </div>
-                    <div class="stack-card__face stack-card__back">
-                      <p class="stack-card__where" data-i18n="stack.where.every">Todos los proyectos</p>
-                      <p class="stack-card__how" data-i18n="stack.claude.how">Desarrollo bajo ODD: specs, decisiones y evidencia por tarea; reviso cada cambio. MCP de solo lectura en rindetuplata y evals de 6 LLMs en Mena Nails.</p>
-                    </div>
-                  </div>
-                  <button class="stack-card__toggle" type="button" aria-pressed="false" data-stack-js hidden>
-                    <span class="stack-card__sr">Claude Code · Codex<span data-i18n="stack.toggle">: dónde y cómo lo usé</span></span>
                   </button>
                 </li>
               </ul>
@@ -845,8 +832,8 @@
                 <time datetime="2026-10-28" data-i18n="writing.pm.date">28 oct 2026</time>
                 <span data-i18n="writing.pm.kind">Postmortem · 8 min</span>
               </span>
-              <span class="writing-title" data-i18n="writing.pm.title">ofertaSUPER se quedó sin CPU: el problema era el algoritmo</span>
-              <span class="writing-summary" data-i18n="writing.pm.summary">Vercel pausó el sitio 30 días. Sin métricas por ruta, lo diagnostiqué leyendo el código y midiendo una réplica: 1.200 millones de comparaciones por request, y un índice que las bajó a cero.</span>
+              <span class="writing-title" data-i18n="writing.pm.title">Cómo reduje el consumo de CPU de ofertaSUPER</span>
+              <span class="writing-summary" data-i18n="writing.pm.summary">Con un índice por EAN bajé el tiempo de CPU por página de 10–16 s a 18–173 ms en una réplica local. El sitio volvió a estar en línea el 14 de noviembre de 2026.</span>
               <span class="writing-cta" data-i18n="writing.read">Leer</span>
             </a>
           </li>
@@ -881,10 +868,7 @@
         <div class="section-head">
           <p class="eyebrow" data-i18n="contact.eyebrow">Contacto</p>
           <h2 data-i18n="contact.title">Escribime</h2>
-          <p data-i18n="contact.lead">
-            Busco un rol de backend o de integraciones con IA, full-time, remoto
-            o híbrido en AMBA. Si tenés una posición o un proyecto, contame.
-          </p>
+          <p data-i18n="contact.lead">Busco un puesto de AI Engineer a tiempo completo, remoto o híbrido en AMBA. Hablo español nativo e inglés B2.</p>
         </div>
         <div class="contact-links glass">
           <a href="mailto:castiglionemateo1@gmail.com"
@@ -905,7 +889,7 @@
     </main>
 
     <footer class="site-footer">
-      <span>Mateo Vazquez Castiglione · <span data-i18n="footer.role">Desarrollador backend e integraciones con IA</span></span>
+      <span>Mateo Vazquez Castiglione · <span data-i18n="footer.role">AI Engineer</span></span>
       <div class="footer-social">
         <a href="https://github.com/Mateocas1" target="_blank" rel="noreferrer">GitHub</a>
         <a href="https://www.linkedin.com/in/vazquezmateo" target="_blank" rel="noreferrer">LinkedIn</a>

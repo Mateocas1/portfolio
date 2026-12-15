@@ -20,7 +20,7 @@ const storage = {
 const translations = {
   es: {
     "a11y.skip": "Saltar al contenido",
-    "meta.title": "Mateo Vazquez Castiglione | Desarrollador backend e integraciones con IA",
+    "meta.title": "Mateo Vazquez Castiglione | AI Engineer",
     "a11y.nav": "Navegación principal",
     "a11y.proof": "Números de los proyectos",
     "alt.portrait": "Foto de Mateo Vazquez Castiglione",
@@ -37,11 +37,11 @@ const translations = {
     "toggle.lang": "EN",
     "toggle.theme": "Claro",
     "menu.toggle": "Menú",
-    "hero.status": "Disponible para roles de backend e integraciones con IA · Buenos Aires",
+    "hero.status": "Disponible para trabajar · Buenos Aires",
     "hero.role":
-      "Desarrollador backend e integraciones con IA: construyo backend en TypeScript/Node y PostgreSQL, y también en Python, Go y Java; integro LLMs en flujos reales con confirmación humana y evals.",
+      "AI Engineer · Agentes LLM, tool calling con MCP y evals",
     "hero.lead":
-      "Diseño, decido y verifico: defino los tests, los criterios de revisión y las mediciones. Agentes de IA escriben buena parte del código bajo esos tests y esa revisión. Abajo, un trabajo para una clienta y cuatro proyectos propios, contados como historias.",
+      "Construyo agentes en TypeScript y Python con PostgreSQL. El modelo propone cambios y una persona o una regla de negocio los aprueba. Cuando programo, defino las pruebas, los agentes escriben código y reviso cada cambio.",
     "cta.resume": "Descargar CV",
     "cta.projects": "Ver proyectos",
     "num.p50": "1,2 ms",
@@ -87,11 +87,11 @@ const translations = {
     "project.rtp.stat1": "días seguidos de datos crudos archivados, sin huecos (14/10 → 09/11)",
     "project.rtp.stat2": "fuentes de datos, un adaptador cada una",
     "project.rtp.stat3": "p50 del ranking con caché (antes 108 ms, k6)",
-    "project.mena.range": "may 2026 – oct 2026",
-    "project.mena.client": "Clienta freelance · trabajo terminado",
+    "project.mena.range": "may 2026 – actualidad",
+    "project.mena.client": "AI Engineer freelance · mantenimiento",
     "project.mena.prod": "Pre-lanzamiento",
     "project.mena.summary":
-      "Software para un estudio de uñas en Boulogne, trabajo remoto.",
+      "La dueña consulta turnos y stock desde Telegram y confirma cada cambio con un toque. Un servicio en Python verifica los comprobantes de las señas.",
     "project.mena.problem":
       "La dueña de un estudio de uñas en Boulogne necesitaba que sus clientas reservaran y pagaran la seña online, y poder consultar turnos y stock desde el celular.",
     "project.mena.discovery":
@@ -99,20 +99,20 @@ const translations = {
     "project.mena.solution":
       "Una API de inventario en Go y PostgreSQL con contrato OpenAPI 3.1; un asistente de Telegram en TypeScript que usa esa API por MCP y no escribe nada sin que la dueña lo confirme con un botón de un solo uso; un verificador de comprobantes en Python donde aprueba código determinístico, nunca el modelo; y la app de turnos con Mercado Pago Checkout Pro.",
     "project.mena.result":
-      "Elegí el modelo con un eval propio de 87 casos de tool-calling sobre 6 LLMs: el elegido aprobó completos 84 de 87. El verificador aprobó 0 de 30 comprobantes adversariales en un set sintético de 150, con los modelos elegidos. Quedó en pre-lanzamiento: no hay un deploy público para visitar.",
+      "Comparé 6 LLMs en 87 casos. El elegido acertó la herramienta en el 98,9 % y pasó 84 casos completos. En una prueba con 150 comprobantes sintéticos, el verificador rechazó o derivó a revisión los 30 adversariales.",
     "project.mena.change":
-      "Probaría el verificador con comprobantes reales (el set es sintético) y dejaría un deploy en línea antes de cerrar el trabajo.",
+      "Antes de abrir las reservas al público, probaría el verificador con comprobantes reales anonimizados.",
     "project.super.label": "may 2026 – actualidad",
     "project.super.summary":
       "Comparador de precios de supermercados argentinos: buscás un producto, ves su precio en cada súper y armás una canasta que mezcla tiendas.",
     "project.super.problem":
-      "Vercel pausó el sitio por pasarse de la CPU del plan gratuito.",
+      "A medida que crecía el catálogo, comparar precios consumía cada vez más CPU.",
     "project.super.discovery":
       "Cada producto recorría todas las ofertas: unos 1.200 millones de comparaciones por request y 10-16 s de CPU por página.",
     "project.super.solution":
       "Un índice por EAN armado una vez por proceso. Antes de cambiar el algoritmo dejé el viejo como oráculo y un test que cuenta lecturas.",
     "project.super.result":
-      "De 10-16 s a 18-173 ms de CPU por página, medido en réplica local, con salida idéntica en 25 de 25 casos. El sitio volvió a estar en línea el 14/11, con más de 25.000 productos de 5 supermercados.",
+      "De 10-16 s a 18-173 ms de CPU por página, medido en réplica local, con salida idéntica en 25 de 25 casos. Hoy ofertasuper.com compara más de 25.000 productos de 5 supermercados.",
     "project.super.change":
       "Mediría la CPU por ruta desde el primer deploy: el plan gratuito no da esa métrica, así que el arreglo está medido en una réplica local y todavía no en producción.",
     "project.super.stat1": "productos de 5 supermercados, en un catálogo diario",
@@ -130,7 +130,7 @@ const translations = {
     "skills.eyebrow": "Stack",
     "skills.title": "Con qué trabajo",
     "skills.lead":
-      "El foco está en el backend y las integraciones con IA: APIs, datos y LLMs con confirmación humana. El frontend va al final.",
+      "Uso TypeScript para conectar agentes con herramientas por MCP, Python para verificar comprobantes y PostgreSQL para guardar los datos.",
     "education.eyebrow": "Formación",
     "education.title": "Formación",
     "edu.utn.title": "Diplomatura Professional Full-Stack Developer",
@@ -140,9 +140,9 @@ const translations = {
     "contact.eyebrow": "Contacto",
     "contact.title": "Escribime",
     "contact.lead":
-      "Busco un rol de backend o de integraciones con IA, full-time, remoto o híbrido en AMBA. Si tenés una posición o un proyecto, contame.",
+      "Busco un puesto de AI Engineer a tiempo completo, remoto o híbrido en AMBA. Hablo español nativo e inglés B2.",
     "contact.email.label": "Correo",
-    "footer.role": "Desarrollador backend e integraciones con IA",
+    "footer.role": "AI Engineer",
     "nav.writing": "Escritos",
     "project.super.live": "En línea",
     "project.planner.status": "Repo público con CI",
@@ -164,14 +164,14 @@ const translations = {
     "writing.pm.date": "28 oct 2026",
     "writing.pm.kind": "Postmortem · 8 min",
     "writing.pm.title":
-      "ofertaSUPER se quedó sin CPU: el problema era el algoritmo",
+      "Cómo reduje el consumo de CPU de ofertaSUPER",
     "writing.pm.summary":
-      "Vercel pausó el sitio 30 días. Sin métricas por ruta, lo diagnostiqué leyendo el código y midiendo una réplica: 1.200 millones de comparaciones por request, y un índice que las bajó a cero.",
+      "Con un índice por EAN bajé el tiempo de CPU por página de 10–16 s a 18–173 ms en una réplica local. El sitio volvió a estar en línea el 14 de noviembre de 2026.",
     "writing.read": "Leer",
   },
   en: {
     "a11y.skip": "Skip to content",
-    "meta.title": "Mateo Vazquez Castiglione | Backend & AI integrations developer",
+    "meta.title": "Mateo Vazquez Castiglione | AI Engineer",
     "a11y.nav": "Main navigation",
     "a11y.proof": "Project numbers",
     "alt.portrait": "Photo of Mateo Vazquez Castiglione",
@@ -188,11 +188,11 @@ const translations = {
     "toggle.lang": "ES",
     "toggle.theme": "Light",
     "menu.toggle": "Menu",
-    "hero.status": "Open to backend and AI integration roles · Buenos Aires",
+    "hero.status": "Open to work · Buenos Aires",
     "hero.role":
-      "Backend & AI integrations developer: I build backends in TypeScript/Node and PostgreSQL, and also in Python, Go and Java; I integrate LLMs into real workflows with human confirmation and evals.",
+      "AI Engineer · LLM agents, tool calling with MCP and evals",
     "hero.lead":
-      "I design, decide and verify: I define the tests, the review criteria and the measurements. AI agents write much of the code under those tests and that review. Below: one client job and four projects of my own, told as stories.",
+      "I build agents with TypeScript, Python and PostgreSQL. The model proposes changes and a person or a business rule approves them. I define the tests, coding agents write the code and I review every change.",
     "cta.resume": "Download resume",
     "cta.projects": "View projects",
     "num.p50": "1.2 ms",
@@ -238,11 +238,11 @@ const translations = {
     "project.rtp.stat1": "days in a row of raw data archived, no gaps (14 Oct → 9 Nov)",
     "project.rtp.stat2": "data sources, one adapter each",
     "project.rtp.stat3": "ranking p50 with cache (108 ms before, k6)",
-    "project.mena.range": "May 2026 – Oct 2026",
-    "project.mena.client": "Freelance client · finished",
+    "project.mena.range": "May 2026 – present",
+    "project.mena.client": "Freelance AI Engineer · ongoing maintenance",
     "project.mena.prod": "Pre-launch",
     "project.mena.summary":
-      "Software for a nail studio in Boulogne, remote work.",
+      "The owner can check bookings and stock in Telegram and confirm each change with one tap. A Python service verifies deposit receipts.",
     "project.mena.problem":
       "The owner of a nail studio in Boulogne needed her clients to book and pay the deposit online, and to check bookings and stock from her phone.",
     "project.mena.discovery":
@@ -250,20 +250,20 @@ const translations = {
     "project.mena.solution":
       "An inventory API in Go and PostgreSQL with an OpenAPI 3.1 contract; a Telegram assistant in TypeScript that uses that API through MCP and writes nothing until the owner confirms it with a single-use button; a Python receipt verifier where deterministic code approves, never the model; and the booking app with Mercado Pago Checkout Pro.",
     "project.mena.result":
-      "I chose the model with my own eval of 87 tool-calling cases across 6 LLMs: the chosen one fully passed 84 of 87. The verifier approved 0 of 30 adversarial receipts on a synthetic set of 150, with the chosen models. It stayed pre-launch: there is no public deploy to visit.",
+      "I compared 6 LLMs across 87 cases. The selected model chose the right tool 98.9% of the time and fully passed 84 cases. In a test with 150 synthetic receipts, the verifier rejected or flagged all 30 adversarial examples for review.",
     "project.mena.change":
-      "I would test the verifier on real receipts (the set is synthetic) and leave a live deploy before closing the job.",
+      "Before opening bookings to the public, I’d test the verifier with anonymized real receipts.",
     "project.super.label": "may 2026 – present",
     "project.super.summary":
       "An Argentine supermarket price comparator: search a product, see its price at every store and build a basket that mixes stores.",
     "project.super.problem":
-      "Vercel paused the site for going over the free plan's CPU.",
+      "As the catalog grew, comparing prices took more and more CPU time.",
     "project.super.discovery":
       "Every product scanned every offer: about 1.2 billion comparisons per request and 10-16 s of CPU per page.",
     "project.super.solution":
       "An EAN index built once per process. Before changing the algorithm I kept the old one as an oracle, plus a test that counts reads.",
     "project.super.result":
-      "From 10-16 s to 18-173 ms of CPU per page, measured on a local replica, with identical output in 25 of 25 cases. The site came back online on 14 Nov, with more than 25,000 products from 5 supermarkets.",
+      "From 10-16 s to 18-173 ms of CPU per page, measured on a local replica, with identical output in 25 of 25 cases. Today, ofertasuper.com compares over 25,000 products across 5 supermarkets.",
     "project.super.change":
       "I would measure CPU per route from the first deploy: the free plan does not report it, so the fix is measured on a local replica and not yet in production.",
     "project.super.stat1": "products from 5 supermarkets, in a daily catalogue",
@@ -281,7 +281,7 @@ const translations = {
     "skills.eyebrow": "Stack",
     "skills.title": "What I work with",
     "skills.lead":
-      "The focus is the backend and AI integrations: APIs, data and LLMs with human confirmation. The frontend comes last.",
+      "I use TypeScript to connect agents to tools over MCP, Python to verify receipts and PostgreSQL to store data.",
     "education.eyebrow": "Education",
     "education.title": "Education",
     "edu.utn.title": "Diplomatura Professional Full-Stack Developer",
@@ -291,9 +291,9 @@ const translations = {
     "contact.eyebrow": "Contact",
     "contact.title": "Get in touch",
     "contact.lead":
-      "I'm looking for a backend or AI integrations role, full-time, remote or hybrid in the Buenos Aires metro area (AMBA). If you have a position or a project, tell me about it.",
+      "I’m looking for a full-time AI Engineer role, remote or hybrid in Greater Buenos Aires. I speak native Spanish and B2 English.",
     "contact.email.label": "Email",
-    "footer.role": "Backend & AI integrations developer",
+    "footer.role": "AI Engineer",
     "nav.writing": "Writing",
     "project.super.live": "Live",
     "project.planner.status": "Public repo with CI",
@@ -315,9 +315,9 @@ const translations = {
     "writing.pm.date": "Oct 28, 2026",
     "writing.pm.kind": "Postmortem · 8 min (in Spanish)",
     "writing.pm.title":
-      "ofertaSUPER ran out of CPU: the problem was the algorithm",
+      "How I reduced CPU usage on ofertaSUPER",
     "writing.pm.summary":
-      "Vercel paused the site for 30 days. With no per-route metrics, I diagnosed it by reading the code and measuring a replica: 1.2 billion comparisons per request, and an index that took them to zero.",
+      "An EAN index cut CPU time per page from 10–16 s to 18–173 ms on a local replica. The site came back online on November 14, 2026.",
     "writing.read": "Read",
   },
 };
@@ -362,6 +362,10 @@ function applyLanguage(lang) {
   const dictionary = translations[lang] ?? translations.es;
   root.dataset.lang = lang;
   root.lang = lang;
+  const resume = `./CV_Mateo_Vazquez_Castiglione${lang === "en" ? "_EN" : ""}.pdf`;
+  document.querySelectorAll("[data-resume]").forEach((link) => {
+    link.href = resume;
+  });
   document.querySelectorAll("[data-i18n]").forEach((node) => {
     const key = node.dataset.i18n;
     if (dictionary[key]) node.textContent = dictionary[key];

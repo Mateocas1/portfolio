@@ -1,6 +1,6 @@
 # portfolio
 
-Personal portfolio of Mateo Vazquez Castiglione — backend & AI integrations developer (APIs, data and LLM integrations). Static site: plain
+Personal portfolio of Mateo Vazquez Castiglione — AI Engineer (LLM agents, MCP and evals). Static site: plain
 HTML, CSS and ES modules, no build step and no dependencies. Deployed at https://mateocas1.github.io/portfolio/.
 
 ## Preview locally
