@@ -51,7 +51,7 @@ const translations = {
     "num.cpu": "18-173 ms",
     "proof.cpu": "de CPU por página en ofertaSUPER, antes 10-16 s",
     "proof.cpu.source": "réplica local · postmortem",
-    "proof.llm": "aprobaciones indebidas con comprobantes adversariales sintéticos",
+    "proof.llm": "aprobaciones indebidas en 30 comprobantes adversariales sintéticos, con los modelos elegidos",
     "proof.llm.source": "Mena Nails · receipt-verifier",
     "proof.prs": "pull requests integrados con CI",
     "projects.eyebrow": "Proyectos",
@@ -64,7 +64,6 @@ const translations = {
     "project.link.caseInventory": "Caso técnico: inventario",
     "project.link.postmortem": "Postmortem",
     "project.link.verifier": "Verificador",
-    "project.link.assistant": "Asistente",
     "psr.problem": "Problema",
     "psr.discovery": "Qué descubrí",
     "psr.solution": "Qué construí",
@@ -89,7 +88,7 @@ const translations = {
     "project.rtp.stat3": "p50 del ranking con caché (antes 108 ms, k6)",
     "project.mena.range": "may 2026 – actualidad",
     "project.mena.client": "AI Engineer freelance · mantenimiento",
-    "project.mena.prod": "Pre-lanzamiento",
+    "project.mena.prod": "Desplegada y lista para lanzar",
     "project.mena.summary":
       "La dueña consulta turnos y stock desde Telegram y confirma cada cambio con un toque. Un servicio en Python verifica los comprobantes de las señas.",
     "project.mena.problem":
@@ -202,7 +201,7 @@ const translations = {
     "num.cpu": "18-173 ms",
     "proof.cpu": "of CPU per page on ofertaSUPER, down from 10-16 s",
     "proof.cpu.source": "local replica · postmortem",
-    "proof.llm": "false approvals on synthetic adversarial payment receipts",
+    "proof.llm": "false approvals on 30 synthetic adversarial receipts, with the chosen models",
     "proof.llm.source": "Mena Nails · receipt-verifier",
     "proof.prs": "pull requests merged through CI",
     "projects.eyebrow": "Projects",
@@ -215,7 +214,6 @@ const translations = {
     "project.link.caseInventory": "Technical case: inventory",
     "project.link.postmortem": "Postmortem",
     "project.link.verifier": "Verifier",
-    "project.link.assistant": "Assistant",
     "psr.problem": "Problem",
     "psr.discovery": "What I found",
     "psr.solution": "What I built",
@@ -240,7 +238,7 @@ const translations = {
     "project.rtp.stat3": "ranking p50 with cache (108 ms before, k6)",
     "project.mena.range": "May 2026 – present",
     "project.mena.client": "Freelance AI Engineer · ongoing maintenance",
-    "project.mena.prod": "Pre-launch",
+    "project.mena.prod": "Deployed and ready to launch",
     "project.mena.summary":
       "The owner can check bookings and stock in Telegram and confirm each change with one tap. A Python service verifies deposit receipts.",
     "project.mena.problem":
