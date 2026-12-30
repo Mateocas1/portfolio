@@ -87,10 +87,10 @@ const translations = {
     "project.rtp.stat2": "fuentes de datos, un adaptador cada una",
     "project.rtp.stat3": "p50 del ranking con caché (antes 108 ms, k6)",
     "project.mena.range": "may 2026 – actualidad",
-    "project.mena.client": "AI Engineer freelance · mantenimiento",
+    "project.mena.client": "AI Engineer independiente · mantenimiento",
     "project.mena.prod": "Desplegada y lista para lanzar",
     "project.mena.summary":
-      "La dueña consulta turnos y stock desde Telegram y confirma cada cambio con un toque. Un servicio en Python verifica los comprobantes de las señas.",
+      "Un asistente de Telegram para que la dueña consulte turnos y stock y confirme cada cambio con un toque. Cada seña por transferencia se compara con los registros de Mercado Pago.",
     "project.mena.problem":
       "La dueña de un estudio de uñas en Boulogne necesitaba que sus clientas reservaran y pagaran la seña online, y poder consultar turnos y stock desde el celular.",
     "project.mena.discovery":
@@ -100,7 +100,7 @@ const translations = {
     "project.mena.result":
       "Comparé 6 LLMs en 87 casos. El elegido acertó la herramienta en el 98,9 % y pasó 84 casos completos. En una prueba con 150 comprobantes sintéticos, el verificador rechazó o derivó a revisión los 30 adversariales.",
     "project.mena.change":
-      "Antes de abrir las reservas al público, probaría el verificador con comprobantes reales anonimizados.",
+      "Empezaría por comparar cada transferencia con Mercado Pago. Primero hice un lector de comprobantes con IA; funcionaba en las pruebas, pero lo saqué del flujo porque el registro del pago da una respuesta más segura.",
     "project.super.label": "may 2026 – actualidad",
     "project.super.summary":
       "Comparador de precios de supermercados argentinos: buscás un producto, ves su precio en cada súper y armás una canasta que mezcla tiendas.",
@@ -237,10 +237,10 @@ const translations = {
     "project.rtp.stat2": "data sources, one adapter each",
     "project.rtp.stat3": "ranking p50 with cache (108 ms before, k6)",
     "project.mena.range": "May 2026 – present",
-    "project.mena.client": "Freelance AI Engineer · ongoing maintenance",
+    "project.mena.client": "Independent AI Engineer · ongoing maintenance",
     "project.mena.prod": "Deployed and ready to launch",
     "project.mena.summary":
-      "The owner can check bookings and stock in Telegram and confirm each change with one tap. A Python service verifies deposit receipts.",
+      "The owner can check bookings and stock in Telegram and confirm each change with one tap. Each deposit by bank transfer is matched against Mercado Pago's records.",
     "project.mena.problem":
       "The owner of a nail studio in Boulogne needed her clients to book and pay the deposit online, and to check bookings and stock from her phone.",
     "project.mena.discovery":
@@ -250,7 +250,7 @@ const translations = {
     "project.mena.result":
       "I compared 6 LLMs across 87 cases. The selected model chose the right tool 98.9% of the time and fully passed 84 cases. In a test with 150 synthetic receipts, the verifier rejected or flagged all 30 adversarial examples for review.",
     "project.mena.change":
-      "Before opening bookings to the public, I’d test the verifier with anonymized real receipts.",
+      "I’d start by matching each transfer against Mercado Pago. I first built an AI receipt reader; it worked in tests, but I took it out of the flow because the payment record gives a surer answer.",
     "project.super.label": "may 2026 – present",
     "project.super.summary":
       "An Argentine supermarket price comparator: search a product, see its price at every store and build a basket that mixes stores.",

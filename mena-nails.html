@@ -103,7 +103,7 @@
 
     <main id="main" class="section-shell case-study-page">
       <section class="hero-copy reveal">
-        <p class="eyebrow text-appear">Caso técnico · Freelance</p>
+        <p class="eyebrow text-appear">Caso técnico · Proyecto para una clienta</p>
         <h1 class="text-appear">Mena Nails</h1>
         <p class="role-line text-appear">
           <span>Sistema de turnos, pagos y automatización</span>
@@ -134,10 +134,10 @@
           <p class="eyebrow text-appear">Caso técnico · Producto 1</p>
           <h2 class="text-appear">Reservas y señas sin perseguir comprobantes.</h2>
           <p class="text-appear">
-            Desarrollado entre mayo y junio de 2026 con Next.js, Convex y Clerk:
-            Mercado Pago Checkout Pro con webhooks, comprobantes de transferencia
-            validados por un verificador con LLMs y revisión manual, y turnos
-            confirmados sincronizados a Google Calendar.
+            Desarrollado desde mayo de 2026 con Next.js, Convex y Clerk:
+            señas por transferencia que se comparan al centavo con los registros de
+            Mercado Pago, revisión manual de lo dudoso y turnos confirmados
+            sincronizados a Google Calendar. Mercado Pago Checkout Pro está hecho y apagado.
           </p>
           <p class="text-appear">
             La app tiene tests unitarios (Vitest) y E2E (Playwright) que corren
@@ -150,22 +150,20 @@
             <span>Solución</span>
             <b>Reserva, pago y agenda integrados</b>
             <p>
-              Señas por Mercado Pago Checkout Pro con webhooks; transferencias
-              como flujo alternativo, con el comprobante validado por un
-              microservicio en Python (FastAPI): deepseek-v4-flash, con
-              qwen3.8-flash y OCR local (Tesseract) como respaldo; turnos
-              confirmados sincronizados a Google Calendar.
+              Cada transferencia se busca por su monto exacto en los movimientos
+              de Mercado Pago. Si coincide uno solo, el turno se confirma; si hay
+              duda, decide la dueña. Los turnos confirmados van a Google Calendar.
             </p>
           </article>
           <article class="text-appear">
             <span>Tradeoffs</span>
-            <b>Los modelos ayudan, no deciden solos</b>
+            <b>Saber cuándo sacar la IA</b>
             <p>
               Comparé 6 LLMs y medí los elegidos sobre 150 comprobantes
               sintéticos: con ellos, 0 aprobaciones indebidas en 30
               comprobantes adversariales (montos editados, duplicados, prompt
-              injection) y 99,7 % de exactitud por campo. Aprobar lo decide
-              código determinístico; si todo falla, decide una persona.
+              injection) y 99,7 % de exactitud por campo. Después saqué el lector del
+              flujo: el registro del pago da una respuesta más segura que una imagen.
             </p>
           </article>
           <article class="text-appear">

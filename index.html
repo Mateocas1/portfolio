@@ -230,16 +230,16 @@
             </div>
             <p class="project-meta">
               <span data-i18n="project.mena.range">may 2026 – actualidad</span>
-              <span data-i18n="project.mena.client">AI Engineer freelance · mantenimiento</span>
+              <span data-i18n="project.mena.client">AI Engineer independiente · mantenimiento</span>
               <span data-i18n="project.mena.prod">Desplegada y lista para lanzar</span>
             </p>
-            <p class="project-summary" data-i18n="project.mena.summary">La dueña consulta turnos y stock desde Telegram y confirma cada cambio con un toque. Un servicio en Python verifica los comprobantes de las señas.</p>
+            <p class="project-summary" data-i18n="project.mena.summary">Un asistente de Telegram para que la dueña consulte turnos y stock y confirme cada cambio con un toque. Cada seña por transferencia se compara con los registros de Mercado Pago.</p>
             <dl class="psr">
               <div><dt data-i18n="psr.problem">Problema</dt><dd data-i18n="project.mena.problem">La dueña de un estudio de uñas en Boulogne necesitaba que sus clientas reservaran y pagaran la seña online, y poder consultar turnos y stock desde el celular.</dd></div>
               <div><dt data-i18n="psr.discovery">Qué descubrí</dt><dd data-i18n="project.mena.discovery">Que la decisión riesgosa no podía quedar en manos de un modelo: una escritura equivocada en la agenda o un comprobante falso cuestan plata. Y que el modelo había que elegirlo midiendo.</dd></div>
               <div><dt data-i18n="psr.solution">Qué construí</dt><dd data-i18n="project.mena.solution">Una API de inventario en Go y PostgreSQL con contrato OpenAPI 3.1; un asistente de Telegram en TypeScript que usa esa API por MCP y no escribe nada sin que la dueña lo confirme con un botón de un solo uso; un verificador de comprobantes en Python donde aprueba código determinístico, nunca el modelo; y la app de turnos con Mercado Pago Checkout Pro.</dd></div>
               <div><dt data-i18n="psr.result">Resultado medido</dt><dd data-i18n="project.mena.result">Comparé 6 LLMs en 87 casos. El elegido acertó la herramienta en el 98,9 % y pasó 84 casos completos. En una prueba con 150 comprobantes sintéticos, el verificador rechazó o derivó a revisión los 30 adversariales.</dd></div>
-              <div><dt data-i18n="psr.change">Qué cambiaría hoy</dt><dd data-i18n="project.mena.change">Antes de abrir las reservas al público, probaría el verificador con comprobantes reales anonimizados.</dd></div>
+              <div><dt data-i18n="psr.change">Qué cambiaría hoy</dt><dd data-i18n="project.mena.change">Empezaría por comparar cada transferencia con Mercado Pago. Primero hice un lector de comprobantes con IA; funcionaba en las pruebas, pero lo saqué del flujo porque el registro del pago da una respuesta más segura.</dd></div>
             </dl>
             <p class="project-tech">
               Go · PostgreSQL · OpenAPI · TypeScript · MCP · Python · FastAPI ·
