@@ -40,16 +40,16 @@ Buenos Aires, Argentina · \href{mailto:castiglionemateo1@gmail.com}{castiglione
 \href{https://mateocas1.github.io/portfolio/}{mateocas1.github.io/portfolio}\par
 
 \section{Resumen}
-Construyo agentes LLM con tool calling (MCP) donde el modelo propone y una persona o código determinístico aprueba, y elijo modelos con evals propios: 87 casos sobre 6 LLMs para el asistente de una clienta. Backend en TypeScript/Node, Python y PostgreSQL.\par
+Construyo agentes LLM con tool calling (MCP) donde el modelo propone y una persona o código determinístico aprueba, y elijo modelos con evals propios. Backend en TypeScript/Node, Python y PostgreSQL.\par
 
 \section{Experiencia}
-\role{AI Engineer freelance}{may 2026 – actualidad}
-\textbf{Mena Nails}, estudio de uñas en Boulogne · remoto · may 2026 – actualidad · mantenimiento. Código público: \gh{receipt-verifier}\par
+\role{AI Engineer, proyecto independiente para una clienta}{may 2026 – actualidad}
+\textbf{Mena Nails}, sistema de reservas y pagos para un estudio de uñas de Boulogne · en línea en menanails.com, en prelanzamiento. Código público: \gh{receipt-verifier}\par
 \begin{itemize}
   \item Diseñé el asistente de Telegram en TypeScript (grammY, MCP SDK) para que el LLM nunca escriba solo: cada escritura es una propuesta que se confirma con un botón de un solo uso.
-  \item Elegí el modelo del asistente con un eval propio de 87 casos de tool-calling sobre 6 LLMs: el elegido acertó la herramienta en el 98,9\,\% de los casos y aprobó completos 84 de 87.
-  \item Hice un verificador de comprobantes en Python (FastAPI, Pydantic) donde aprueba código determinístico, nunca el modelo: 0 de 30 adversariales aprobados en un set sintético de 150, con los modelos elegidos.
-  \item Armé la app de turnos y señas con Next.js, Convex, Clerk y Mercado Pago Checkout Pro, con tests unitarios (Vitest) y E2E (Playwright) en CI.
+  \item Elegí el modelo del asistente con un eval propio de unos 90 casos por candidato: el más preciso era demasiado lento para un chat, así que elegí el que pasó 88 de 91 y respondía a tiempo.
+  \item Hice un control que compara cada transferencia al centavo con los registros de Mercado Pago de la dueña. Antes hice un lector de comprobantes con IA en Python (FastAPI): no aprobó ninguno de los 30 adulterados de un set sintético de 150, e igual lo saqué, porque el registro del pago da una respuesta más segura.
+  \item Armé la app de turnos y señas con Next.js, React y Convex, con tests unitarios (Vitest) y E2E (Playwright) en CI.
 \end{itemize}
 
 \section{Proyectos}
@@ -67,7 +67,7 @@ Construyo agentes LLM con tool calling (MCP) donde el modelo propone y una perso
 \section{Habilidades}
 \textbf{IA:} LLMs con tool-calling y MCP, confirmación humana, evals propios, cascada de modelos con circuit breaker\par
 \textbf{Lenguajes:} TypeScript, Python, SQL, Go\par
-\textbf{Backend e integraciones:} Node.js, FastAPI, Pydantic, PostgreSQL, OpenAPI 3.1, Mercado Pago Checkout Pro, Telegram (grammY), Convex, Tauri 2 (Rust)\par
+\textbf{Backend e integraciones:} Node.js, FastAPI, Pydantic, PostgreSQL, OpenAPI 3.1, Mercado Pago, Telegram (grammY), Convex, Tauri 2 (Rust)\par
 \textbf{Testing y CI:} Vitest, pytest, node:test, GitHub Actions, Docker\par
 \textbf{Cómo trabajo:} trabajo con agentes de IA (Claude Code): defino pruebas y criterios de revisión y reviso cada cambio.\par
 \textbf{Frontend:} React, Next.js\par
@@ -83,5 +83,5 @@ Construyo agentes LLM con tool calling (MCP) donde el modelo propone y una perso
 \role{Secundario completo · EES N°14 Benito Lynch}{2018 – 2023}
 
 \section{Idiomas}
-Español: nativo · Inglés: B2\par
+Español: nativo · Inglés: C1\par
 \end{document}

@@ -183,12 +183,12 @@
             >
           </li>
           <li>
-            <b class="proof-value">84 / 87</b>
+            <b class="proof-value">88 / 91</b>
             <span class="proof-label" data-i18n="proof.eval"
               >casos de tool-calling aprobados completos por el modelo elegido</span
             >
             <span class="proof-source" data-i18n="proof.eval.source"
-              >Mena Nails · eval propio sobre 6 LLMs</span
+              >Mena Nails · eval propio</span
             >
           </li>
           <li>
@@ -231,14 +231,14 @@
             <p class="project-meta">
               <span data-i18n="project.mena.range">may 2026 – actualidad</span>
               <span data-i18n="project.mena.client">AI Engineer independiente · mantenimiento</span>
-              <span data-i18n="project.mena.prod">Desplegada y lista para lanzar</span>
+              <span data-i18n="project.mena.prod">En línea, en prelanzamiento</span>
             </p>
             <p class="project-summary" data-i18n="project.mena.summary">Un asistente de Telegram para que la dueña consulte turnos y stock y confirme cada cambio con un toque. Cada seña por transferencia se compara con los registros de Mercado Pago.</p>
             <dl class="psr">
               <div><dt data-i18n="psr.problem">Problema</dt><dd data-i18n="project.mena.problem">La dueña de un estudio de uñas en Boulogne necesitaba que sus clientas reservaran y pagaran la seña online, y poder consultar turnos y stock desde el celular.</dd></div>
               <div><dt data-i18n="psr.discovery">Qué descubrí</dt><dd data-i18n="project.mena.discovery">Que la decisión riesgosa no podía quedar en manos de un modelo: una escritura equivocada en la agenda o un comprobante falso cuestan plata. Y que el modelo había que elegirlo midiendo.</dd></div>
-              <div><dt data-i18n="psr.solution">Qué construí</dt><dd data-i18n="project.mena.solution">Una API de inventario en Go y PostgreSQL con contrato OpenAPI 3.1; un asistente de Telegram en TypeScript que usa esa API por MCP y no escribe nada sin que la dueña lo confirme con un botón de un solo uso; un verificador de comprobantes en Python donde aprueba código determinístico, nunca el modelo; y la app de turnos con Mercado Pago Checkout Pro.</dd></div>
-              <div><dt data-i18n="psr.result">Resultado medido</dt><dd data-i18n="project.mena.result">Comparé 6 LLMs en 87 casos. El elegido acertó la herramienta en el 98,9 % y pasó 84 casos completos. En una prueba con 150 comprobantes sintéticos, el verificador rechazó o derivó a revisión los 30 adversariales.</dd></div>
+              <div><dt data-i18n="psr.solution">Qué construí</dt><dd data-i18n="project.mena.solution">Una API de inventario en Go y PostgreSQL con contrato OpenAPI 3.1; un asistente de Telegram en TypeScript que usa esa API por MCP y no escribe nada sin que la dueña lo confirme con un botón de un solo uso; la app de turnos, con un control que compara cada transferencia con los registros de Mercado Pago; y un lector de comprobantes con IA en Python, que después saqué del flujo.</dd></div>
+              <div><dt data-i18n="psr.result">Resultado medido</dt><dd data-i18n="project.mena.result">Medí cada modelo candidato con unos 90 casos propios. El más preciso tardaba más de 20 segundos en diez de ellos, así que elegí el que pasó 88 de 91 y respondía a tiempo. El lector de comprobantes, probado con 150 sintéticos, no aprobó ninguno de los 30 adulterados.</dd></div>
               <div><dt data-i18n="psr.change">Qué cambiaría hoy</dt><dd data-i18n="project.mena.change">Empezaría por comparar cada transferencia con Mercado Pago. Primero hice un lector de comprobantes con IA; funcionaba en las pruebas, pero lo saqué del flujo porque el registro del pago da una respuesta más segura.</dd></div>
             </dl>
             <p class="project-tech">
@@ -867,7 +867,7 @@
         <div class="section-head">
           <p class="eyebrow" data-i18n="contact.eyebrow">Contacto</p>
           <h2 data-i18n="contact.title">Escribime</h2>
-          <p data-i18n="contact.lead">Busco un puesto de AI Engineer a tiempo completo, remoto o híbrido en AMBA. Hablo español nativo e inglés B2.</p>
+          <p data-i18n="contact.lead">Busco un puesto de AI Engineer a tiempo completo, remoto o híbrido en AMBA. Hablo español nativo e inglés C1.</p>
         </div>
         <div class="contact-links glass">
           <a href="mailto:castiglionemateo1@gmail.com"

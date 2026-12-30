@@ -40,16 +40,16 @@ Buenos Aires, Argentina · \href{mailto:castiglionemateo1@gmail.com}{castiglione
 \href{https://mateocas1.github.io/portfolio/}{mateocas1.github.io/portfolio}\par
 
 \section{Summary}
-I build LLM agents with tool calling (MCP) where the model proposes and a person or deterministic code approves, and I pick models with my own evals: 87 cases across 6 LLMs for a client's assistant. Backends in TypeScript/Node, Python and PostgreSQL.\par
+I build LLM agents with tool calling (MCP) where the model proposes and a person or deterministic code approves, and I pick models with my own evals. Backends in TypeScript/Node, Python and PostgreSQL.\par
 
 \section{Experience}
-\role{Freelance AI Engineer}{May 2026 – present}
-\textbf{Mena Nails}, nail studio in Boulogne · remote · May 2026 – present · ongoing maintenance. Public code: \gh{receipt-verifier}\par
+\role{AI Engineer, independent project for one client}{May 2026 – present}
+\textbf{Mena Nails}, booking and payments system for a nail studio in Buenos Aires province · online at menanails.com, in pre-launch. Public code: \gh{receipt-verifier}\par
 \begin{itemize}
   \item Designed the Telegram assistant in TypeScript (grammY, MCP SDK) so the LLM never writes on its own: every write is a proposal confirmed with a single-use button.
-  \item Chose the assistant's model with my own eval of 87 tool-calling cases across 6 LLMs: the chosen model picked the right tool in 98.9\,\% of cases and fully passed 84 of 87.
-  \item Built a Python receipt verifier (FastAPI, Pydantic) where deterministic code approves, never the model: 0 of 30 adversarial receipts approved on a synthetic set of 150, with the chosen models.
-  \item Built the booking and deposit app with Next.js, Convex, Clerk and Mercado Pago Checkout Pro, with unit (Vitest) and E2E (Playwright) tests in CI.
+  \item Chose the assistant's model with my own eval of about 90 cases per candidate: the most accurate one was too slow for a chat, so I chose the one that passed 88 of 91 and answered in time.
+  \item Built a check that matches each bank transfer to the exact cent against the owner's Mercado Pago records. Before that I built an AI receipt reader in Python (FastAPI): it approved none of 30 tampered receipts in a synthetic set of 150, and I still took it out, because the payment record gives a surer answer.
+  \item Built the booking and deposit app with Next.js, React and Convex, with unit (Vitest) and E2E (Playwright) tests in CI.
 \end{itemize}
 
 \section{Projects}
@@ -67,7 +67,7 @@ I build LLM agents with tool calling (MCP) where the model proposes and a person
 \section{Skills}
 \textbf{AI:} LLMs with tool calling and MCP, human confirmation, custom evals, model cascade with circuit breakers\par
 \textbf{Languages:} TypeScript, Python, SQL, Go\par
-\textbf{Backend and integrations:} Node.js, FastAPI, Pydantic, PostgreSQL, OpenAPI 3.1, Mercado Pago Checkout Pro, Telegram (grammY), Convex, Tauri 2 (Rust)\par
+\textbf{Backend and integrations:} Node.js, FastAPI, Pydantic, PostgreSQL, OpenAPI 3.1, Mercado Pago, Telegram (grammY), Convex, Tauri 2 (Rust)\par
 \textbf{Testing and CI:} Vitest, pytest, node:test, GitHub Actions, Docker\par
 \textbf{How I work:} I work with AI agents (Claude Code): I define the tests and review criteria and I review every change.\par
 \textbf{Frontend:} React, Next.js\par
@@ -79,9 +79,9 @@ I build LLM agents with tool calling (MCP) where the model proposes and a person
 
 \section{Education}
 \role{CBC (UBA entry cycle), Computer Engineering · UBA XXI}{Aug 2026 – first semester 2027; then Computer Engineering at UBA}
-\role{Full-Stack Developer Diploma · UTN FRBA (187 h, completed; not a degree)}{Nov 2025 – May 2026}
+\role{Full-Stack Developer Diploma · UTN FRBA (187 h, completed)}{Nov 2025 – May 2026}
 \role{High school diploma · EES N°14 Benito Lynch}{2018 – 2023}
 
 \section{Languages}
-Spanish: native · English: B2\par
+Spanish: native · English: C1\par
 \end{document}

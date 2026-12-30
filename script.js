@@ -47,7 +47,7 @@ const translations = {
     "num.p50": "1,2 ms",
     "num.products": "+25.000",
     "proof.eval": "casos de tool-calling aprobados completos por el modelo elegido",
-    "proof.eval.source": "Mena Nails · eval propio sobre 6 LLMs",
+    "proof.eval.source": "Mena Nails · eval propio",
     "num.cpu": "18-173 ms",
     "proof.cpu": "de CPU por página en ofertaSUPER, antes 10-16 s",
     "proof.cpu.source": "réplica local · postmortem",
@@ -88,7 +88,7 @@ const translations = {
     "project.rtp.stat3": "p50 del ranking con caché (antes 108 ms, k6)",
     "project.mena.range": "may 2026 – actualidad",
     "project.mena.client": "AI Engineer independiente · mantenimiento",
-    "project.mena.prod": "Desplegada y lista para lanzar",
+    "project.mena.prod": "En línea, en prelanzamiento",
     "project.mena.summary":
       "Un asistente de Telegram para que la dueña consulte turnos y stock y confirme cada cambio con un toque. Cada seña por transferencia se compara con los registros de Mercado Pago.",
     "project.mena.problem":
@@ -96,9 +96,9 @@ const translations = {
     "project.mena.discovery":
       "Que la decisión riesgosa no podía quedar en manos de un modelo: una escritura equivocada en la agenda o un comprobante falso cuestan plata. Y que el modelo había que elegirlo midiendo.",
     "project.mena.solution":
-      "Una API de inventario en Go y PostgreSQL con contrato OpenAPI 3.1; un asistente de Telegram en TypeScript que usa esa API por MCP y no escribe nada sin que la dueña lo confirme con un botón de un solo uso; un verificador de comprobantes en Python donde aprueba código determinístico, nunca el modelo; y la app de turnos con Mercado Pago Checkout Pro.",
+      "Una API de inventario en Go y PostgreSQL con contrato OpenAPI 3.1; un asistente de Telegram en TypeScript que usa esa API por MCP y no escribe nada sin que la dueña lo confirme con un botón de un solo uso; la app de turnos, con un control que compara cada transferencia con los registros de Mercado Pago; y un lector de comprobantes con IA en Python, que después saqué del flujo.",
     "project.mena.result":
-      "Comparé 6 LLMs en 87 casos. El elegido acertó la herramienta en el 98,9 % y pasó 84 casos completos. En una prueba con 150 comprobantes sintéticos, el verificador rechazó o derivó a revisión los 30 adversariales.",
+      "Medí cada modelo candidato con unos 90 casos propios. El más preciso tardaba más de 20 segundos en diez de ellos, así que elegí el que pasó 88 de 91 y respondía a tiempo. El lector de comprobantes, probado con 150 sintéticos, no aprobó ninguno de los 30 adulterados.",
     "project.mena.change":
       "Empezaría por comparar cada transferencia con Mercado Pago. Primero hice un lector de comprobantes con IA; funcionaba en las pruebas, pero lo saqué del flujo porque el registro del pago da una respuesta más segura.",
     "project.super.label": "may 2026 – actualidad",
@@ -139,7 +139,7 @@ const translations = {
     "contact.eyebrow": "Contacto",
     "contact.title": "Escribime",
     "contact.lead":
-      "Busco un puesto de AI Engineer a tiempo completo, remoto o híbrido en AMBA. Hablo español nativo e inglés B2.",
+      "Busco un puesto de AI Engineer a tiempo completo, remoto o híbrido en AMBA. Hablo español nativo e inglés C1.",
     "contact.email.label": "Correo",
     "footer.role": "AI Engineer",
     "nav.writing": "Escritos",
@@ -197,7 +197,7 @@ const translations = {
     "num.p50": "1.2 ms",
     "num.products": "25,000+",
     "proof.eval": "tool-calling cases fully passed by the chosen model",
-    "proof.eval.source": "Mena Nails · my own eval across 6 LLMs",
+    "proof.eval.source": "Mena Nails · my own eval",
     "num.cpu": "18-173 ms",
     "proof.cpu": "of CPU per page on ofertaSUPER, down from 10-16 s",
     "proof.cpu.source": "local replica · postmortem",
@@ -238,7 +238,7 @@ const translations = {
     "project.rtp.stat3": "ranking p50 with cache (108 ms before, k6)",
     "project.mena.range": "May 2026 – present",
     "project.mena.client": "Independent AI Engineer · ongoing maintenance",
-    "project.mena.prod": "Deployed and ready to launch",
+    "project.mena.prod": "Online, in pre-launch",
     "project.mena.summary":
       "The owner can check bookings and stock in Telegram and confirm each change with one tap. Each deposit by bank transfer is matched against Mercado Pago's records.",
     "project.mena.problem":
@@ -246,9 +246,9 @@ const translations = {
     "project.mena.discovery":
       "That the risky decision could not be left to a model: a wrong write to the schedule or a fake receipt costs money. And that the model had to be chosen by measuring.",
     "project.mena.solution":
-      "An inventory API in Go and PostgreSQL with an OpenAPI 3.1 contract; a Telegram assistant in TypeScript that uses that API through MCP and writes nothing until the owner confirms it with a single-use button; a Python receipt verifier where deterministic code approves, never the model; and the booking app with Mercado Pago Checkout Pro.",
+      "An inventory API in Go and PostgreSQL with an OpenAPI 3.1 contract; a Telegram assistant in TypeScript that uses that API through MCP and writes nothing until the owner confirms it with a single-use button; the booking app, with a check that matches each transfer against Mercado Pago records; and an AI receipt reader in Python, which I later took out of the flow.",
     "project.mena.result":
-      "I compared 6 LLMs across 87 cases. The selected model chose the right tool 98.9% of the time and fully passed 84 cases. In a test with 150 synthetic receipts, the verifier rejected or flagged all 30 adversarial examples for review.",
+      "I ran each candidate model on about 90 cases of my own. The most accurate one took over 20 seconds in ten of them, so I chose the one that passed 88 of 91 and answered in time. The receipt reader, tested on 150 synthetic receipts, approved none of the 30 tampered ones.",
     "project.mena.change":
       "I’d start by matching each transfer against Mercado Pago. I first built an AI receipt reader; it worked in tests, but I took it out of the flow because the payment record gives a surer answer.",
     "project.super.label": "may 2026 – present",
@@ -289,7 +289,7 @@ const translations = {
     "contact.eyebrow": "Contact",
     "contact.title": "Get in touch",
     "contact.lead":
-      "I’m looking for a full-time AI Engineer role, remote or hybrid in Greater Buenos Aires. I speak native Spanish and B2 English.",
+      "I’m looking for a full-time AI Engineer role, remote or hybrid in Greater Buenos Aires. I speak native Spanish and C1 English.",
     "contact.email.label": "Email",
     "footer.role": "AI Engineer",
     "nav.writing": "Writing",
